@@ -1,0 +1,24 @@
+User-agent: *
+Allow: /
+
+# Block admin and API (not indexable)
+Disallow: /admin/
+Disallow: /api/
+Allow: /api/share.php
+
+# Block user-specific pages
+Disallow: /login
+Disallow: /register
+Disallow: /profile
+Disallow: /saved
+
+# Block search (duplicate content)
+Disallow: /search
+
+# Block system files
+Disallow: /set_superadmin.php
+Disallow: /*.php$
+Allow: /sitemap.xml
+
+# Sitemap
+Sitemap: https://www.uttgo.com/sitemap.xml
